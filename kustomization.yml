@@ -1,0 +1,15 @@
+resources:
+  - backend/deployment.yml
+  - backend/service.yml
+  - frontend/deployment.yml
+  - frontend/service.yml
+  - ingress.yml
+
+images:
+  - name: 688632975484.dkr.ecr.us-east-1.amazonaws.com/tweet/production/backend
+    newName: 688632975484.dkr.ecr.us-east-1.amazonaws.com/tweet/production/backend
+    newTag: v1.0
+
+  - name: 688632975484.dkr.ecr.us-east-1.amazonaws.com/tweet/production/frontend
+    newName: 688632975484.dkr.ecr.us-east-1.amazonaws.com/tweet/production/frontend
+    newTag: v1.0
